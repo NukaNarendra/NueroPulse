@@ -129,11 +129,6 @@ neuralpulse-core/
 * **🛡 Risk Control:** Human approval gates for high-impact actions
 * **📈 Enterprise Ready:** Designed for cloud, fintech, and large-scale platforms
 
----
-
-##  Hackathon Submission Note
-
-This repository represents the **official hackathon submission** for **NeuralPulse **.
 
 ---
 
